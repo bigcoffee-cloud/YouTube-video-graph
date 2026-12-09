@@ -1,0 +1,9 @@
+{
+  "id": "youtube-video-graph",
+  "name": "YouTube Video Graph",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Summarize YouTube videos with your AI provider (no YouTube API key), extract keywords, discover related videos and explore them as a video graph.",
+  "author": "YouTube Video Graph",
+  "isDesktopOnly": false
+}

@@ -1,0 +1,27 @@
+{
+  "name": "obsidian-youtube-video-graph",
+  "version": "1.0.0",
+  "description": "Obsidian plugin: summarize YouTube videos with AI (no YouTube API key), extract keywords, discover related videos and grow a video graph.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+    "typecheck": "tsc -noEmit -skipLibCheck",
+    "test": "tsx scripts/test-parsers.ts",
+    "test:live": "tsx scripts/test-live-youtube.ts"
+  },
+  "keywords": [
+    "obsidian",
+    "youtube",
+    "ai",
+    "graph"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "esbuild": "^0.25.0",
+    "obsidian": "^1.16.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
